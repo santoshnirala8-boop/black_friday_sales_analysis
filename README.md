@@ -1,100 +1,86 @@
-# 📊 Black Friday Sales Analysis
+# 🛍️ Black Friday Sales Analysis
 
-## Project Overview
+End-to-end data analytics capstone project on **550,068 Black Friday transactions** using **Excel, SQL, Python, Statistics and Power BI**.
 
-This is an end-to-end **Data Analytics Capstone Project** based on Black Friday sales data.
+🏆 **Capstone score: 86/100**
 
-The project focuses on analyzing customer purchasing behavior, sales patterns, and product performance to generate meaningful business insights.
+---
 
-🏆 **Capstone Score: 86/100 (86%)**
+## 📌 Business Problem
 
-## 🎯 Project Objectives
+A retail store wants to know **who its best customers are, which products and cities drive sales, and where to focus its next Black Friday campaign.**
 
-- Clean and validate the sales dataset
-- Analyze the data using SQL
-- Perform Exploratory Data Analysis (EDA) using Python
-- Apply statistical and hypothesis testing
-- Build an interactive Power BI dashboard
-- Identify meaningful business insights
-- Present findings in a business-friendly format
+## 📊 Dataset
 
-## 🛠️ Tools & Technologies
+| Item | Value |
+|---|---|
+| Transactions | 550,068 |
+| Customers | 5,891 |
+| Products | 3,631 |
+| Total sales | 5.1 billion |
+| Columns | Gender, Age, Occupation, City Category, Years in City, Marital Status, Product Categories, Purchase |
 
-- Excel
-- SQL
-- Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
-- Statistics
-- Power BI
+## 🔄 Workflow
 
-## 🔄 Project Workflow
+```
+Raw data → Excel (validation & cleaning) → SQL (aggregation & segmentation)
+        → Python (EDA) → Statistics (hypothesis tests) → Power BI (dashboard) → Recommendations
+```
 
-**Data → Excel → SQL → Python/EDA → Statistical Analysis → Power BI → Business Insights**
+---
 
-### 1. Excel
-- Data validation
-- Data cleaning
-- Initial data preparation
+## 🔍 Key Findings
 
-### 2. SQL
-- Data querying
-- Filtering and aggregation
-- Customer and sales analysis
+| # | Finding |
+|---|---|
+| 1 | **The top 10% of customers (590 people) generated 36% of total revenue.** |
+| 2 | The **26–35 age group** is the biggest segment, with **40%** of sales. |
+| 3 | **City Category B** leads with **41.5%** of sales (C: 32.7%, A: 25.8%). |
+| 4 | **Product Category 1** alone brings in **37.5%** of sales, followed by Categories 5 (18.5%) and 8 (16.8%). |
+| 5 | Men account for **77%** of sales and spend more per transaction on average (9,438 vs 8,735). |
+| 6 | Hypothesis tests (t-test, ANOVA, Chi-square) confirmed that purchase amounts differ **significantly** by gender, age group and city category (**p < 0.001**). |
 
-### 3. Python
-- Data preparation
-- Exploratory Data Analysis
-- Pandas and NumPy for data manipulation
-- Data visualization using Matplotlib and Seaborn
+## 💡 Recommendations
 
-### 4. Statistical Analysis
-- Formulated analytical questions
-- Performed hypothesis testing
-- Interpreted statistical results
+1. **Target the 26–35 segment** with personalised offers and product bundles.
+2. **Prioritise City Category B** for stock allocation and promotions.
+3. **Push Product Category 1** and cross-sell Categories 5 and 8 to raise basket size.
+4. **Run a loyalty programme for the top 10% of customers**, who bring in over a third of revenue.
 
-### 5. Power BI
-- Created an interactive dashboard
-- Visualized important sales patterns
-- Presented analytical findings
+---
 
-### 6. Project analysis report ppt
- - Executive summary and key finding
- - Perfromance snapshot
- - Key Insight and Strategic Recommendation
-  
+## 📈 Power BI Dashboard
+
+**Page 1: Executive Sales Dashboard**
+
+![Executive dashboard](dashboard_page1_executive.png)
+
+**Page 2: Marketing & Customer Insights**
+
+![Marketing dashboard](dashboard_page2_marketing.png)
+
+---
 
 ## 📁 Project Files
 
 | File | Description |
 |---|---|
-| `Black_Friday_sql_python_pipeline.ipynb` | Python EDA, analysis and statistical work |
-| `SQL PDF QUERY.pdf` | SQL queries used for project analysis |
-| `black friday sale bi.pbix` | Power BI interactive dashboard |
-| `README.md` | Project documentation |
-| `Black Friday Sales Analysis Report.pptx` | Project analysis, findings, insights and recommendations |
+| `Black_Friday_sql_python_pipeline.ipynb` | Python EDA, SQL-in-Python queries and statistical tests |
+| `SQL PDF QUERY.pdf` | SQL queries used in the analysis |
+| `black fridaly sale bi.pbix` | Power BI dashboard (2 pages) |
+| `BLACK FRIDAY ANALYSIS REPORT.docx` | Executive summary, findings and recommendations |
+| `dashboard_page1_executive.png`, `dashboard_page2_marketing.png` | Dashboard screenshots |
 
-## 📈 Key Skills Demonstrated
+## 🛠️ Skills Demonstrated
 
-- Data Cleaning
-- Exploratory Data Analysis
-- SQL Analysis
-- Python Data Analysis
-- Statistical Analysis
-- Data Visualization
-- Power BI Dashboard Development
-- Business Insights
+`Data Cleaning` · `SQL (Joins, CTEs, Window Functions)` · `Pandas` · `EDA` · `Hypothesis Testing` · `DAX` · `Power BI` · `Business Recommendations`
 
-## 🏆 Achievement
+## ▶️ How to View
 
-**Score: 86/100 (86%)**
+- **Dashboard:** download the `.pbix` file and open it in Power BI Desktop (free).
+- **Notebook:** open the `.ipynb` file on GitHub or in Jupyter / Google Colab.
 
-Successfully completed the Black Friday Sales Analysis Capstone Project.
+---
 
-## 👨‍💻 Author
-
-**Santosh Nirala**
-
-Aspiring Data Analyst | Excel | SQL | Python | Power BI | Tableau | GenAI | Business Analytics
+👤 **Santosh Kumar Nirala**, Data Analyst | SQL · Python · Excel · Power BI · Tableau
+[LinkedIn](https://www.linkedin.com/in/santosh-nirala-a13617184)
